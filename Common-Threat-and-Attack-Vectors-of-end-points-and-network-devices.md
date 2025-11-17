@@ -3,15 +3,39 @@ Before proceeding with our actual topic, it is imperative to understand the diff
 
 <html>
 <body>
-<!--StartFragment--><div style="box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(21, 28, 43); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="box-sizing: border-box; margin: 0px; padding: 0px; font-size: 24px;">Common Threats and Attack Vectors of Network Devices</span><br style="box-sizing: border-box; margin: 0px; padding: 0px;"></div><p style="box-sizing: border-box; margin: 0px 0px 1.6rem; padding: 0px; font-size: 16px; line-height: 2.6rem; color: rgb(21, 28, 43); font-family: &quot;Source Sans Pro&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">The unprecedented growth in today's Information and Communication Technology (<span data-testid="glossary-term" class="glossary-term" style="box-sizing: border-box; margin: 0px; padding: 0px; cursor: pointer; text-underline-offset: 2px; color: inherit; text-decoration: underline dotted rgb(148, 148, 148) !important;">ICT</span>) networks has transformed the world into a global village. On the other hand, it has also given rise to multifarious malicious activities by cyber attackers. As we have already studied, the various network devices are the backbone of modern<span> </span><span data-testid="glossary-term" class="glossary-term" style="box-sizing: border-box; margin: 0px; padding: 0px; cursor: pointer; text-underline-offset: 2px; color: inherit; text-decoration: underline dotted rgb(148, 148, 148) !important;">ICT</span><span> </span>networks. To ensure confidentiality, integrity, and availability (<span data-testid="glossary-term" class="glossary-term" style="box-sizing: border-box; margin: 0px; padding: 0px; cursor: pointer; text-underline-offset: 2px; color: inherit; text-decoration: underline dotted rgb(148, 148, 148) !important;">CIA</span>) in our networks and systems, it is imperative that we implement security hardening measures to these devices. Some common goals of hardening include protection from unauthorised access &amp; attacks/exploits, enforcement of access policies, prevention of data theft, and continuous availability of critical systems.</p>
+<!--StartFragment--><h1 data-start="145" data-end="202">Common Threats and Attack Vectors of Network Devices</h1>
+<p data-start="204" data-end="482">The rapid expansion of today’s Information and Communication Technology (ICT) networks has connected the world like never before. However, this growth has also increased the number and variety of cyber threats targeting network devices — the backbone of modern ICT environments.</p>
+<p data-start="484" data-end="682">To maintain <strong data-start="496" data-end="550">Confidentiality, Integrity, and Availability (CIA)</strong> of systems and networks, it is essential to apply proper <strong data-start="608" data-end="630">security hardening</strong> to all network devices. Hardening protects against:</p>
+<ul data-start="684" data-end="830">
+<li data-start="684" data-end="707">
+<p data-start="686" data-end="707">Unauthorized access</p>
+</li>
+<li data-start="708" data-end="743">
+<p data-start="710" data-end="743">Exploitation of vulnerabilities</p>
+</li>
+<li data-start="744" data-end="758">
+<p data-start="746" data-end="758">Data theft</p>
+</li>
+<li data-start="759" data-end="784">
+<p data-start="761" data-end="784">System unavailability</p>
+</li>
+<li data-start="785" data-end="830">
+<p data-start="787" data-end="830">Malicious manipulation of network traffic</p>
+</li>
+</ul>
+<p data-start="832" data-end="910">Below is a breakdown of common threats and their corresponding attack vectors.</p>
+<hr data-start="912" data-end="915">
+<h1 data-start="917" data-end="963">📊 Threats, Descriptions, and Attack Vectors</h1>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Threat | Description | Attack Vector
 -- | -- | --
-Unauthorised access | Gain unauthorised control of a network device, and then the complete network. | Password attacks (brute force, dictionary & hybrid)Exploit known vulnerabilities, e.g. RCESocial Engineering/Phishing attack to trick network administrators into disclosing sensitive information such as usernames and passwords of devices
-Denial of Service (DoS) | Disruption of critical devices and services to make them unavailable to genuine users. | Flooding devices with fake requestsExploiting vulnerabilities in logical or resource handlingManipulating network packets
-Man-in-the-Middle Attacks | Intercept the network requests between two parties by masquerading as each other to steal sensitive information or alter/manipulate the requests. | ARP spoofingDNS spoofingRogue access points
-Privilege escalation | Gaining higher-level privileges or rights to perform restricted actions, e.g. accessing sensitive information or executing malicious code. | Weak passwords or use of the same passwords for user and admin accountsExploiting vulnerabilitiesMisconfigurations
-Bandwidth theft/ hotlinking | Linking a bandwidth-intensive resource (image or video) from an external website to its original website, without permission. This can cause increased traffic to the original website. | Scraping large volumes of dataDoS attacksMalware attacks
+Unauthorized Access | Gain unauthorized control of a network device and potentially the entire network. | - Password attacks (brute force, dictionary, hybrid)  - Exploit known vulnerabilities (e.g., RCE)  - Social engineering/phishing to steal admin credentials
+Denial of Service (DoS) | Disruption of critical devices/services, making them unavailable to legitimate users. | - Flooding devices with fake requests  - Exploiting logic or resource handling vulnerabilities  - Manipulating network packets
+Man-in-the-Middle (MitM) | Intercepting and altering communication between two parties to steal or manipulate data. | - ARP spoofing  - DNS spoofing  - Rogue access points
+Privilege Escalation | Obtaining higher-level rights to perform restricted or malicious actions. | - Weak/same passwords for user and admin accounts  - Exploiting vulnerabilities  - Misconfigurations
+Bandwidth Theft / Hotlinking | Using bandwidth-intensive resources (images/videos) hosted on another site without permission, causing high traffic to the victim site. | - Scraping large volumes of data  - DoS attacks
+Malware Attacks | Infecting devices to steal data, disrupt operations, or gain persistent access. | - Malicious payload delivery through phishing  - Exploit kits  - Compromised devices spreading malware across the network
 
-<!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
