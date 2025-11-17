@@ -1,0 +1,2 @@
+Network monitoring tools are enablers for maintaining the security and performance of networks. These tools use sophisticated algorithms and protocols to capture and analyse real-time network traffic. In addition, they enable network administrators to detect and troubleshoot problems such as bandwidth bottlenecks, network outages, and security threats. Some commonly used tools and their usage is mentioned below:
+<img width="1774" height="887" alt="Screenshot 2025-11-17 145534" src="https://github.com/user-attachments/assets/6f652acb-1735-468b-ade0-8a21091ba7d7" />
